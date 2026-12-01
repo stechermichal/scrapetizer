@@ -156,15 +156,33 @@
     "dayOfWeek": "úterý",
     "items": [
       {
-        "name": "Menu not posted yet",
-        "price": 0,
-        "description": "Check back later"
+        "name": "Dýňový krém",
+        "price": 65
+      },
+      {
+        "name": "Salát z rukoly, cherry rajčátek, mozzarelly a pesta",
+        "price": 189
+      },
+      {
+        "name": "Pinsa s rajčatovou omáčkou, mozzarellou a šunkou",
+        "price": 219
+      },
+      {
+        "name": "Ravioli plněné ricottou a špenátem v rajčatové omáčce",
+        "price": 219
+      },
+      {
+        "name": "Tagliatelle s vepřovou panenkou, sušenými rajčaty a rukolou",
+        "price": 229
+      },
+      {
+        "name": "Grilovaný losos s bramborovým pyré a marinovanou ředkvičkou",
+        "price": 279
       }
     ],
     "sourceUrl": "https://www.saporevero.cz/",
-    "scrapedAt": "2026-12-01T06:46:24.887Z",
-    "isAvailable": false,
-    "errorMessage": "No valid menu items found"
+    "scrapedAt": "2026-12-01T09:28:21.735Z",
+    "isAvailable": true
   },
   {
     "restaurantId": "nekazanka",
