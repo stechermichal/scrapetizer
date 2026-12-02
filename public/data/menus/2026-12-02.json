@@ -103,15 +103,33 @@
     "dayOfWeek": "středa",
     "items": [
       {
-        "name": "Menu not posted yet",
-        "price": 0,
-        "description": "Check back later"
+        "name": "Zeleninový krém",
+        "price": 65
+      },
+      {
+        "name": "Míchaný salát s parmskou šunkou",
+        "price": 189
+      },
+      {
+        "name": "Pinsa s rajčatovou omáčkou, mozzarellou, salamem a chilli",
+        "price": 219
+      },
+      {
+        "name": "Tagliatelle s čerstvým tuňákem, cherry rajčátky a rukolou",
+        "price": 229
+      },
+      {
+        "name": "Krémové rajčatové risotto se sýrem stracciatella",
+        "price": 229
+      },
+      {
+        "name": "Soté z vepřové panenky se zelenými fazolkami",
+        "price": 269
       }
     ],
     "sourceUrl": "https://www.saporevero.cz/",
-    "scrapedAt": "2026-12-02T06:46:24.233Z",
-    "isAvailable": false,
-    "errorMessage": "No valid menu items found"
+    "scrapedAt": "2026-12-02T09:29:10.280Z",
+    "isAvailable": true
   },
   {
     "restaurantId": "nekazanka",
