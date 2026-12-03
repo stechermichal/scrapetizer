@@ -4,12 +4,66 @@
     "restaurantName": "Restaurace Hybernská",
     "date": "2026-12-03",
     "dayOfWeek": "čtvrtek",
-    "items": [],
+    "items": [
+      {
+        "name": "Čočková polévka s párkem",
+        "price": 45,
+        "description": "Česnekem, majoránkou a opečeným párkem"
+      },
+      {
+        "name": "Hovězí vývar s játrovým kapáním",
+        "price": 45,
+        "description": "Hovězí vývar se zeleninou a játrovým kapáním"
+      },
+      {
+        "name": "Moravský vrabec",
+        "price": 149,
+        "description": "Z vepřové krkovice s česnekem, cibulí a kmínem, šťáva z výpeku, s dušeným červeným zelím a bramborovým knedlíkem"
+      },
+      {
+        "name": "Krůtí řízečky s vločkami",
+        "price": 154,
+        "description": "Smažené krůtí řízečky ve strouhance s drcenými ovesnými vločkami, bramborovou kaší a tatarskou omáčkou"
+      },
+      {
+        "name": "Bramborák s trhaným vepřovým a černým pivem",
+        "price": 165,
+        "description": "Trhaná vepřová plec, černé pivo, hořčice, chilli, worcester, bramboračky, majonéza z hrubozrnné hořčice a listový salát"
+      },
+      {
+        "name": "Čevabčiči",
+        "price": 149,
+        "description": "Z mletého vepřového masa s mletou paprikou, kořením, pečeným bramborem se slaninou a medovou hořčicí s červenou cibulí"
+      },
+      {
+        "name": "Grilovaný kuřecí steak",
+        "price": 154,
+        "description": "Plátek kuřecích prsou, smetanová parmazánová omáčka, hráškové pyré a vařená zelenina s máslem"
+      },
+      {
+        "name": "Daněk na víně",
+        "price": 165,
+        "description": "Dušená plec z daňka, omáčka z červeného vína, bylinkový knedlík, pečená kořenová zelenina, brusinky"
+      },
+      {
+        "name": "Sous vide hovězí plec",
+        "price": 195,
+        "description": "Pomalu pečená hovězí plec, silná cibulová omáčka, hranolky, tatarská omáčka"
+      },
+      {
+        "name": "Burger s trhaným jelenem",
+        "price": 205,
+        "description": "Bulka s trhaným jelením masem, majonéza z pečeného česneku, nakládsné červené zelí, listový salát, hranolky"
+      },
+      {
+        "name": "Věneček karamelový",
+        "price": 49
+      }
+    ],
     "sourceUrl": "https://www.restauracehybernska.cz/",
     "instagramUrl": "https://www.instagram.com/stories/hybernska_/",
-    "scrapedAt": "2026-12-03T06:46:06.075Z",
-    "isAvailable": false,
-    "errorMessage": "No valid menu items found"
+    "scrapedAt": "2026-12-03T14:06:37.649Z",
+    "isAvailable": true
   },
   {
     "restaurantId": "tiskarna",
