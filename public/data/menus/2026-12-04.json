@@ -148,15 +148,33 @@
     "dayOfWeek": "pátek",
     "items": [
       {
-        "name": "Menu not posted yet",
-        "price": 0,
-        "description": "Check back later"
+        "name": "Dýňový krém se zázvorem",
+        "price": 65
+      },
+      {
+        "name": "Míchaný salát s mozzarellou",
+        "price": 189
+      },
+      {
+        "name": "Pinsa s rajčatovou omáčkou, mozzarellou, prosciuttem a provolou",
+        "price": 219
+      },
+      {
+        "name": "Špagety aglio, olio, s cherry rajčátky a cuketou",
+        "price": 219
+      },
+      {
+        "name": "Tagliatelle alla bolognese s trochou smetany",
+        "price": 229
+      },
+      {
+        "name": "Grilovaná italská klobása s bramborami grenaille a demi",
+        "price": 269
       }
     ],
     "sourceUrl": "https://www.saporevero.cz/",
-    "scrapedAt": "2026-12-04T06:46:30.727Z",
-    "isAvailable": false,
-    "errorMessage": "No valid menu items found"
+    "scrapedAt": "2026-12-04T09:17:22.751Z",
+    "isAvailable": true
   },
   {
     "restaurantId": "nekazanka",
