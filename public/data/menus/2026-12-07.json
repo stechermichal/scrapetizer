@@ -160,15 +160,33 @@
     "dayOfWeek": "pondělí",
     "items": [
       {
-        "name": "Menu not posted yet",
-        "price": 0,
-        "description": "Check back later"
+        "name": "Brokolicový krém",
+        "price": 65
+      },
+      {
+        "name": "Míchaný salát s tuňákem",
+        "price": 189
+      },
+      {
+        "name": "Pinsa s rajčatovou omáčkou, mozzarellou, rukolou a parmazánem",
+        "price": 219
+      },
+      {
+        "name": "Gnocchi s mrkvovým krémem a stracciatellou",
+        "price": 219
+      },
+      {
+        "name": "Rigatoni s boloňským ragú",
+        "price": 229
+      },
+      {
+        "name": "Grilovaný losos se špenátem a česnekem",
+        "price": 279
       }
     ],
     "sourceUrl": "https://www.saporevero.cz/",
-    "scrapedAt": "2026-12-07T06:46:26.096Z",
-    "isAvailable": false,
-    "errorMessage": "No valid menu items found"
+    "scrapedAt": "2026-12-07T09:24:38.865Z",
+    "isAvailable": true
   },
   {
     "restaurantId": "nekazanka",
