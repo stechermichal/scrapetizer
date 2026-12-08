@@ -4,12 +4,66 @@
     "restaurantName": "Restaurace Hybernská",
     "date": "2026-12-08",
     "dayOfWeek": "úterý",
-    "items": [],
+    "items": [
+      {
+        "name": "Čočková polévka",
+        "price": 45,
+        "description": "Polévka z černé čočky se zeleninou"
+      },
+      {
+        "name": "Moravská cibulačka",
+        "price": 45,
+        "description": "S bílým vínem, sýrem a zašlehaným vejcem"
+      },
+      {
+        "name": "Placky s trhaným vepřovým masem",
+        "price": 165,
+        "description": "Bramborové placky s pikantním trhaným vepřovým masem, cibulí, česnekem, pivem, medem, listovým salátem a česnekovou majonézou"
+      },
+      {
+        "name": "Lahůdková sekaná se sýrem",
+        "price": 149,
+        "description": "Sekaná z mletého vepřového masa se sýrem a hořčicí, se šťávou z výpeku, bramborovou kaší, cibulkou v sádle, kyselá okurka"
+      },
+      {
+        "name": "Svíčková na smetaně",
+        "price": 179,
+        "description": "Dušená hovězí plec, smetanová omáčka z kořenové zeleniny, kynutý houskový knedlík, brusinky"
+      },
+      {
+        "name": "Kuře sweet and sour",
+        "price": 154,
+        "description": "Kousky kuřecích prsou ve sladko kyselé omáčce s cibulí, česnekem, paprikami, ananasem, sojovou omáčkou a pečenou jasmínovou rýží"
+      },
+      {
+        "name": "Smažený vepřový řízek",
+        "price": 154,
+        "description": "Z vepřové pečeně s česnekem, hořčicí, tradiční bramborový salát, citrón"
+      },
+      {
+        "name": "Kuřecí prso s bramborovými noky",
+        "price": 149,
+        "description": "Plátky kuřecích prsou se smetanovou omáčkou s houbami, bramborovými noky a pečeným pórkem"
+      },
+      {
+        "name": "Hovězí burrito v tortille",
+        "price": 165,
+        "description": "Sekané hovězí maso, rajčata, fazole, rýže, koriandr, sýr čedar, pšeničná tortilla, hranolky, limetkový dip"
+      },
+      {
+        "name": "Filírovaný hovězí rump steak",
+        "price": 229,
+        "description": "S omáčkou z hrubozrnné hořčice, květákem, pečenými bramborami grenaille s dýní a mandlovým crumblem s bylinkami"
+      },
+      {
+        "name": "Panna cotta s karamelizovanými jablky",
+        "price": 49
+      }
+    ],
     "sourceUrl": "https://www.restauracehybernska.cz/",
     "instagramUrl": "https://www.instagram.com/stories/hybernska_/",
-    "scrapedAt": "2026-12-08T06:46:59.951Z",
-    "isAvailable": false,
-    "errorMessage": "No valid menu items found"
+    "scrapedAt": "2026-12-08T10:31:36.485Z",
+    "isAvailable": true
   },
   {
     "restaurantId": "tiskarna",
