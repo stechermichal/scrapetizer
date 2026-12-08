@@ -106,15 +106,33 @@
     "dayOfWeek": "úterý",
     "items": [
       {
-        "name": "Menu not posted yet",
-        "price": 0,
-        "description": "Check back later"
+        "name": "Paprikový krém",
+        "price": 65
+      },
+      {
+        "name": "Míchaný salát s lososem",
+        "price": 199
+      },
+      {
+        "name": "Pinsa s rajčatovou omáčkou a buvoli mozzarellou",
+        "price": 219
+      },
+      {
+        "name": "Ravioli plněné ricottou na másle a šalvěji",
+        "price": 219
+      },
+      {
+        "name": "Tagliatelle s klobásou, chilli a rajčatovou omáčkou",
+        "price": 229
+      },
+      {
+        "name": "Hovězí stroganoff s bramborovou kaší",
+        "price": 269
       }
     ],
     "sourceUrl": "https://www.saporevero.cz/",
-    "scrapedAt": "2026-12-08T06:47:24.700Z",
-    "isAvailable": false,
-    "errorMessage": "No valid menu items found"
+    "scrapedAt": "2026-12-08T09:22:13.240Z",
+    "isAvailable": true
   },
   {
     "restaurantId": "nekazanka",
