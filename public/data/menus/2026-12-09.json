@@ -156,15 +156,33 @@
     "dayOfWeek": "středa",
     "items": [
       {
-        "name": "Menu not posted yet",
-        "price": 0,
-        "description": "Check back later"
+        "name": "Špenátový krém",
+        "price": 65
+      },
+      {
+        "name": "Míchaný salát se sušenou šunkou",
+        "price": 189
+      },
+      {
+        "name": "Pinsa s rajčatovou omáčkou, mozzarellou a salámem milano",
+        "price": 219
+      },
+      {
+        "name": "Rigatoni s česnekem, olivovým olejem, chilli papričkou a rajčatovou omáčkou",
+        "price": 219
+      },
+      {
+        "name": "Špagety s plody moře",
+        "price": 229
+      },
+      {
+        "name": "Kuřecí stehno s pečenými bramborami a česnekovým dipem",
+        "price": 259
       }
     ],
     "sourceUrl": "https://www.saporevero.cz/",
-    "scrapedAt": "2026-12-09T06:46:28.540Z",
-    "isAvailable": false,
-    "errorMessage": "No valid menu items found"
+    "scrapedAt": "2026-12-09T09:04:27.894Z",
+    "isAvailable": true
   },
   {
     "restaurantId": "nekazanka",
