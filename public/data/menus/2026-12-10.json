@@ -102,15 +102,33 @@
     "dayOfWeek": "čtvrtek",
     "items": [
       {
-        "name": "Menu not posted yet",
-        "price": 0,
-        "description": "Check back later"
+        "name": "Bramborová polévka s kuřecím masem, houbami a kořenovou zeleninou",
+        "price": 65
+      },
+      {
+        "name": "Rukolový salát s cherry rajčátky a mozzarellou",
+        "price": 189
+      },
+      {
+        "name": "Pinsa s rajčatovou omáčkou, mozzarellou, 'ndujou a stracciatellou",
+        "price": 229
+      },
+      {
+        "name": "Tagliatelle s gorgonzolou, sušenými rajčaty a trochou smetany",
+        "price": 219
+      },
+      {
+        "name": "Rigatoni s italskou klobásou v rajčatové omáčce",
+        "price": 229
+      },
+      {
+        "name": "Dušené vepřové maso s paprikovou omáčkou, podávané s bílou rýží",
+        "price": 269
       }
     ],
     "sourceUrl": "https://www.saporevero.cz/",
-    "scrapedAt": "2026-12-10T06:46:42.906Z",
-    "isAvailable": false,
-    "errorMessage": "No valid menu items found"
+    "scrapedAt": "2026-12-10T09:00:24.567Z",
+    "isAvailable": true
   },
   {
     "restaurantId": "nekazanka",
