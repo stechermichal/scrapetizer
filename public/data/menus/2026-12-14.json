@@ -4,12 +4,66 @@
     "restaurantName": "Restaurace Hybernská",
     "date": "2026-12-14",
     "dayOfWeek": "pondělí",
-    "items": [],
+    "items": [
+      {
+        "name": "Bramboračka",
+        "price": 45,
+        "description": "Polévka z kořenové zeleniny a hub, brambory s česnekem a majoránkou"
+      },
+      {
+        "name": "Krémová polévka z bílých fazolí",
+        "price": 45,
+        "description": "Podávaná s pečeným pastinákem a parmazánem"
+      },
+      {
+        "name": "Smažený hermelín",
+        "price": 149,
+        "description": "S vařeným bramborem, máslem, pažitkou a tatarskou omáčkou"
+      },
+      {
+        "name": "Výpečky z daňka",
+        "price": 165,
+        "description": "S cibulí, česnekem, kořením, šťávou z výpeku, kysaným zelí s kedlubnou a staročeským bramborovým knedlíkem"
+      },
+      {
+        "name": "Kung pao",
+        "price": 154,
+        "description": "Z kuřecích stehen s pórkem, arašídy, sojovou omáčkou a jasmínovou rýží"
+      },
+      {
+        "name": "Sous vide krůtí prsa",
+        "price": 159,
+        "description": "V celku pečená krůtí prsa, dijonská omáčka, čočka beluga, brokolice"
+      },
+      {
+        "name": "Kachní roláda",
+        "price": 159,
+        "description": "S drůbežími játra, špenátem, máslem a kořením, šťávou z výpeku, bramborovou kaší a pečenou podzimní zeleninou"
+      },
+      {
+        "name": "Pečené květákové placky",
+        "price": 149,
+        "description": "Pečené květákové placky se sýrem gouda, miso pastou, jarní cibulka, pečenými bramborami grenaille a jogurtovým dipem s tahini pastou a pečeným česnekem"
+      },
+      {
+        "name": "Pečená hovězí plec",
+        "price": 195,
+        "description": "Pomalu pečená hovězí plec, silná cibulová omáčka, hranolky, česneková majonéza omáčka"
+      },
+      {
+        "name": "Fish and chips",
+        "price": 235,
+        "description": "Smažený losos v pivním těstíčku, mačkaný hrášek, tatarská omáčka, hranolky"
+      },
+      {
+        "name": "Tvarohový koláč",
+        "price": 49
+      }
+    ],
     "sourceUrl": "https://www.restauracehybernska.cz/",
     "instagramUrl": "https://www.instagram.com/stories/hybernska_/",
-    "scrapedAt": "2026-12-14T06:46:16.944Z",
-    "isAvailable": false,
-    "errorMessage": "No valid menu items found"
+    "scrapedAt": "2026-12-14T08:29:36.715Z",
+    "isAvailable": true
   },
   {
     "restaurantId": "meatbeer",
