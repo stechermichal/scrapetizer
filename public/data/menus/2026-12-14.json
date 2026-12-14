@@ -129,15 +129,33 @@
     "dayOfWeek": "pondělí",
     "items": [
       {
-        "name": "Menu not posted yet",
-        "price": 0,
-        "description": "Check back later"
+        "name": "Brokolicový krém",
+        "price": 65
+      },
+      {
+        "name": "Míchaný salát s tuňákem a mozzarellou",
+        "price": 189
+      },
+      {
+        "name": "Pinsa s rajčatovou omáčkou, mozzarellou, rukolou a hoblinkami parmazánu",
+        "price": 219
+      },
+      {
+        "name": "Spaghetti aglio, olio e peperoncino",
+        "price": 219
+      },
+      {
+        "name": "Rigatoni s rajčatovou omáčkou, kapary, černými olivami a ančovičkami",
+        "price": 229
+      },
+      {
+        "name": "Uzená klobása s bramborami a malým míchaným salátem",
+        "price": 259
       }
     ],
     "sourceUrl": "https://www.saporevero.cz/",
-    "scrapedAt": "2026-12-14T06:48:45.458Z",
-    "isAvailable": false,
-    "errorMessage": "No valid menu items found"
+    "scrapedAt": "2026-12-14T09:23:32.028Z",
+    "isAvailable": true
   },
   {
     "restaurantId": "nekazanka",
