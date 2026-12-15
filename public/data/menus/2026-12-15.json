@@ -160,15 +160,33 @@
     "dayOfWeek": "úterý",
     "items": [
       {
-        "name": "Menu not posted yet",
-        "price": 0,
-        "description": "Check back later"
+        "name": "Mrkvový krém",
+        "price": 65
+      },
+      {
+        "name": "Míchaný salát s kuřecím masem",
+        "price": 189
+      },
+      {
+        "name": "Pinsa s rajčatovou omáčkou, mozzarellou, klobasou a sýrem provola",
+        "price": 219
+      },
+      {
+        "name": "Gnocchi s rajčatovou omáčkou, stracciatellou a bazalkou",
+        "price": 219
+      },
+      {
+        "name": "Tagliatelle s klobasou a hříbky",
+        "price": 229
+      },
+      {
+        "name": "Grilovaný losos s křupavými brambůrkami grenaille a domácím bylinkovým máslem",
+        "price": 279
       }
     ],
     "sourceUrl": "https://www.saporevero.cz/",
-    "scrapedAt": "2026-12-15T06:46:35.781Z",
-    "isAvailable": false,
-    "errorMessage": "No valid menu items found"
+    "scrapedAt": "2026-12-15T08:49:18.702Z",
+    "isAvailable": true
   },
   {
     "restaurantId": "nekazanka",
