@@ -4,12 +4,66 @@
     "restaurantName": "Restaurace Hybernská",
     "date": "2026-12-16",
     "dayOfWeek": "středa",
-    "items": [],
+    "items": [
+      {
+        "name": "Zelná polévka",
+        "price": 45,
+        "description": "S kysaným zelím, klobásou, mletou paprikou, bramborem a smetanou"
+      },
+      {
+        "name": "Brokolicový krém",
+        "price": 45,
+        "description": "Krémová polévka z čerstvé brokolice s máslem, smetanou a opečenou houskou"
+      },
+      {
+        "name": "Čocka na kyselo",
+        "price": 149,
+        "description": "S rozpečenou šunkou od kosti s medem, hořčicí, pivem, kyselou okurkou a křupavou cibulkou"
+      },
+      {
+        "name": "Dijonské kuřecí řízečky",
+        "price": 154,
+        "description": "Smažené kousky kuřecích prsou, marinované v dijonské hořčici a jogurtu, tradiční bramborový salát, citrón"
+      },
+      {
+        "name": "Batátové placky s hovězím",
+        "price": 169,
+        "description": "Naše batátové placky s trhaným hovězím karabáčkem, medem, chilli, koriandrem, citrónovou trávou, křenovou majonézou a listovým salátem"
+      },
+      {
+        "name": "Krůtí prsa",
+        "price": 159,
+        "description": "Sous vide krůtí prsa, višňová omáčka, bramborová kaše a medová karotka s tymiánem"
+      },
+      {
+        "name": "Králík na česneku",
+        "price": 175,
+        "description": "Pečené králičí stehno, šťáva z výpeku, dušený listový špenát a bramborovým knedlíkem"
+      },
+      {
+        "name": "Kuřecí játra na cibulce",
+        "price": 149,
+        "description": "Dušená kuřecí játra s cibulí, kmínem a slaninou, pečená jasmínová rýže"
+      },
+      {
+        "name": "Kachni prsa s bramborovými rosti",
+        "price": 189,
+        "description": "Pečená kachni prsa s dijonskou omáčkou, bramborovými rosti a pečeným celerem s libečkem"
+      },
+      {
+        "name": "Fish and chips",
+        "price": 235,
+        "description": "Smažený losos v pivním těstíčku, mačkaný hrášek, tatarská omáčka, hranolky"
+      },
+      {
+        "name": "Bílková kremrole",
+        "price": 49
+      }
+    ],
     "sourceUrl": "https://www.restauracehybernska.cz/",
     "instagramUrl": "https://www.instagram.com/stories/hybernska_/",
-    "scrapedAt": "2026-12-16T06:46:17.254Z",
-    "isAvailable": false,
-    "errorMessage": "No valid menu items found"
+    "scrapedAt": "2026-12-16T09:59:47.446Z",
+    "isAvailable": true
   },
   {
     "restaurantId": "tiskarna",
