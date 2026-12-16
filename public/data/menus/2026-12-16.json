@@ -102,15 +102,33 @@
     "dayOfWeek": "středa",
     "items": [
       {
-        "name": "Menu not posted yet",
-        "price": 0,
-        "description": "Check back later"
+        "name": "Čočková polévka se zeleninou a klobásou",
+        "price": 65
+      },
+      {
+        "name": "Míchaný salát s mozzarellou",
+        "price": 189
+      },
+      {
+        "name": "Pinsa s rajčatovou omáčkou, mozzarellou, šunkou, houbami a olivami",
+        "price": 219
+      },
+      {
+        "name": "Ravioli plněné ricottou se smetanou a sýrem grana padano",
+        "price": 219
+      },
+      {
+        "name": "Rigatoni s uzenou klobásou, cibulí, rajčatovou omáčkou a chilli",
+        "price": 229
+      },
+      {
+        "name": "Pečená vepřová panenka s domácími hranolky a bbq omáčkou",
+        "price": 269
       }
     ],
     "sourceUrl": "https://www.saporevero.cz/",
-    "scrapedAt": "2026-12-16T06:46:34.077Z",
-    "isAvailable": false,
-    "errorMessage": "No valid menu items found"
+    "scrapedAt": "2026-12-16T09:34:57.522Z",
+    "isAvailable": true
   },
   {
     "restaurantId": "nekazanka",
