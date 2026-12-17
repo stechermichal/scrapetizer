@@ -157,15 +157,33 @@
     "dayOfWeek": "čtvrtek",
     "items": [
       {
-        "name": "Menu not posted yet",
-        "price": 0,
-        "description": "Check back later"
+        "name": "Zeleninový krém",
+        "price": 65
+      },
+      {
+        "name": "Řecký salát",
+        "price": 189
+      },
+      {
+        "name": "Pinsa se čtyřmi druhy sýrů",
+        "price": 219
+      },
+      {
+        "name": "Tagliatelle s parmskou šunkou, hříbky a smetanou",
+        "price": 229
+      },
+      {
+        "name": "Rigatoni s rajčatovou omáčkou chilli a česnekem",
+        "price": 219
+      },
+      {
+        "name": "Kuřecí prsa s hranolky a parmazánovou omáčkou",
+        "price": 269
       }
     ],
     "sourceUrl": "https://www.saporevero.cz/",
-    "scrapedAt": "2026-12-17T06:46:29.763Z",
-    "isAvailable": false,
-    "errorMessage": "No valid menu items found"
+    "scrapedAt": "2026-12-17T09:19:29.279Z",
+    "isAvailable": true
   },
   {
     "restaurantId": "nekazanka",
