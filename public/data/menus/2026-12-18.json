@@ -1,0 +1,231 @@
+[
+  {
+    "restaurantId": "hybernska",
+    "restaurantName": "Restaurace Hybernská",
+    "date": "2026-12-18",
+    "dayOfWeek": "pátek",
+    "items": [
+      {
+        "name": "Kapustová polévka",
+        "price": 45,
+        "description": "S mletou paprikou, smetanou, bramborem a klobásou"
+      },
+      {
+        "name": "Kuřecí vývar se špenátovým kapáním",
+        "price": 45,
+        "description": "Kuřecí polévka s masem, zeleninou a špenátovým kapáním"
+      },
+      {
+        "name": "Savojský kuřecí řízek",
+        "price": 159,
+        "description": "Obalený ve strouhance a vejcích s bramborovou kaší a okurkovým salátem"
+      },
+      {
+        "name": "Znojemská hovězí pečeně",
+        "price": 175,
+        "description": "Dušená hovězí plec, silná cibulová omáčka, na másle restované okurky, pečená jasmínová rýže"
+      },
+      {
+        "name": "Špíz z kuřecích stehýnek",
+        "price": 149,
+        "description": "S cibulí, paprikou, klobásou, americké brambory, pečená papriky a bbq majonézou"
+      },
+      {
+        "name": "Cmunda se šunkou od kosti",
+        "price": 165,
+        "description": "Domácí bramborák s rozpečenou šunkou od kosti s rumem, hořčici, medem, kysaným zelím a listovým salátem"
+      },
+      {
+        "name": "Panenka na víně",
+        "price": 169,
+        "description": "Medailonky z vepřové panenky, omáčka z červeného vína, peřený kus kus, kořenová zelenina"
+      },
+      {
+        "name": "Krůta na divoko",
+        "price": 154,
+        "description": "Pečené kousky krůtích stehen s kořením, slaninou, šťávou z výpeku, listovým špenátem a bramborovým knedlíkem"
+      },
+      {
+        "name": "Kachní rizoto",
+        "price": 154,
+        "description": "S trhaným kachním masem, hlávkovým zelím, karotkou, zázvorem, sojovou omáčkou, koriandrem, křupavou cibulkou a strouhaným sýrem ementál"
+      },
+      {
+        "name": "Fish and chips",
+        "price": 235,
+        "description": "Smažený losos v pivním těstíčku, mačkaný hrášek, tatarská omáčka, hranolky"
+      },
+      {
+        "name": "Laskonka",
+        "price": 49
+      }
+    ],
+    "sourceUrl": "https://www.restauracehybernska.cz/",
+    "instagramUrl": "https://www.instagram.com/stories/hybernska_/",
+    "scrapedAt": "2026-12-18T06:46:06.120Z",
+    "isAvailable": true
+  },
+  {
+    "restaurantId": "tiskarna",
+    "restaurantName": "Restaurace Tiskárna",
+    "date": "2026-12-18",
+    "dayOfWeek": "pátek",
+    "items": [
+      {
+        "name": "Krůtí prsa zapečená mozzarellou a rajčaty,pečená zelenina s olivami, krémová polenta, máslová omáčka s bazalkou",
+        "price": 229
+      },
+      {
+        "name": "Pikantní masová směs v bramboráku, zelný salát s křenem",
+        "price": 189
+      },
+      {
+        "name": "Savojský vepřový kotlet, mačkané brambory, citrónová majonéza",
+        "price": 189,
+        "description": "1,3,6,7,8,9,10,11,12"
+      },
+      {
+        "name": "Hovězí pečeně po cikánsku, jasmínová rýže",
+        "price": 179
+      },
+      {
+        "name": "Objednávky online",
+        "price": 0,
+        "description": "Na vašem soukromí nám záleží"
+      }
+    ],
+    "sourceUrl": "https://www.restauracetiskarna.cz/jindrisska/obedy/",
+    "scrapedAt": "2026-12-18T06:46:09.316Z",
+    "isAvailable": true
+  },
+  {
+    "restaurantId": "meatbeer",
+    "restaurantName": "Meat Beer",
+    "date": "2026-12-18",
+    "dayOfWeek": "pátek",
+    "items": [
+      {
+        "name": "Rajská s těstovinou",
+        "price": 59,
+        "description": "Polévka"
+      },
+      {
+        "name": "Švestkový germknödel s vanilkovou omáčkou a máslem",
+        "price": 159
+      },
+      {
+        "name": "Španělský ptáček s jasmínovou rýží",
+        "price": 189
+      },
+      {
+        "name": "Fish & chips s mačkaným hráškem a domácí tatarkou",
+        "price": 199
+      }
+    ],
+    "sourceUrl": "https://www.meatbeer.cz/menu/",
+    "instagramUrl": "https://www.instagram.com/stories/_meatbeer_/",
+    "scrapedAt": "2026-12-18T06:46:16.124Z",
+    "isAvailable": true
+  },
+  {
+    "restaurantId": "magburger",
+    "restaurantName": "Meet&Greet",
+    "date": "2026-12-18",
+    "dayOfWeek": "pátek",
+    "items": [
+      {
+        "name": "Květáková polévka s bramborem, vejcem a sýrem",
+        "price": 50,
+        "description": "Polévka"
+      },
+      {
+        "name": "Hovězí svíčková na smetaně s karlovarským knedlíkem",
+        "price": 180
+      },
+      {
+        "name": "Šunkofleky s kyselou okurkou",
+        "price": 160
+      },
+      {
+        "name": "Hovězí burger s chilli cheddarem, slaninou, vídeňskou cibulkou, jalapeño-koriandrovou omáčkou, bbq omáčkou, rajčaty a salátkem podávaný s hranolky a dipem",
+        "price": 249
+      }
+    ],
+    "sourceUrl": "https://www.magburgerhouse.cz/poledni-menu",
+    "scrapedAt": "2026-12-18T06:46:21.478Z",
+    "isAvailable": true
+  },
+  {
+    "restaurantId": "saporevero",
+    "restaurantName": "Sapore Vero",
+    "date": "2026-12-18",
+    "dayOfWeek": "pátek",
+    "items": [
+      {
+        "name": "Menu not posted yet",
+        "price": 0,
+        "description": "Check back later"
+      }
+    ],
+    "sourceUrl": "https://www.saporevero.cz/",
+    "scrapedAt": "2026-12-18T06:46:24.468Z",
+    "isAvailable": false,
+    "errorMessage": "No valid menu items found"
+  },
+  {
+    "restaurantId": "nekazanka",
+    "restaurantName": "Bistro Nekázanka",
+    "date": "2026-12-18",
+    "dayOfWeek": "pátek",
+    "items": [
+      {
+        "name": "Zelná s klobásou",
+        "price": 59,
+        "description": "Polévka"
+      },
+      {
+        "name": "Poke bowl s krevetami",
+        "price": 229
+      },
+      {
+        "name": "Rigatoni amatriciana",
+        "price": 219
+      },
+      {
+        "name": "Tagliatelle s kuřecím masem a smetanou",
+        "price": 209
+      },
+      {
+        "name": "Kuřecí burrito",
+        "price": 239
+      },
+      {
+        "name": "Hovězí steak, sázené vejce, hranolky",
+        "price": 299
+      }
+    ],
+    "sourceUrl": "https://www.prazskejrej.cz/menu-na-web/bistro-nekazanka-11",
+    "scrapedAt": "2026-12-18T06:46:30.330Z",
+    "isAvailable": true
+  },
+  {
+    "restaurantId": "kantyna",
+    "restaurantName": "Kantýna",
+    "date": "2026-12-18",
+    "dayOfWeek": "pátek",
+    "items": [
+      {
+        "name": "Fazolová polévka s klobásou",
+        "price": 115
+      },
+      {
+        "name": "Čevabčiči",
+        "price": 258,
+        "description": "Vařené brambory"
+      }
+    ],
+    "sourceUrl": "https://www.kantyna.ambi.cz/menu/denni-menu",
+    "scrapedAt": "2026-12-18T06:46:33.014Z",
+    "isAvailable": true
+  }
+]
