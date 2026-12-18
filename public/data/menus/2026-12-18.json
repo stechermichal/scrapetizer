@@ -162,15 +162,33 @@
     "dayOfWeek": "pátek",
     "items": [
       {
-        "name": "Menu not posted yet",
-        "price": 0,
-        "description": "Check back later"
+        "name": "Pórkový krém",
+        "price": 65
+      },
+      {
+        "name": "Míchaný salát s krevetami",
+        "price": 199
+      },
+      {
+        "name": "Pinsa s rajčatovou omáčkou, mozzarellou, šunkou a žampiony",
+        "price": 219
+      },
+      {
+        "name": "Spaghetti s bazalkovým pestem a cherry rajčátky",
+        "price": 219
+      },
+      {
+        "name": "Rigatoni s italskou klobásou a rajčatovou omáčkou",
+        "price": 229
+      },
+      {
+        "name": "Grilovaný mořský vlk se zelenými fazolkami a citronovým velouté",
+        "price": 279
       }
     ],
     "sourceUrl": "https://www.saporevero.cz/",
-    "scrapedAt": "2026-12-18T06:46:24.468Z",
-    "isAvailable": false,
-    "errorMessage": "No valid menu items found"
+    "scrapedAt": "2026-12-18T09:03:48.625Z",
+    "isAvailable": true
   },
   {
     "restaurantId": "nekazanka",
