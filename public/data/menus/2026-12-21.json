@@ -156,15 +156,33 @@
     "dayOfWeek": "pondělí",
     "items": [
       {
-        "name": "Menu not posted yet",
-        "price": 0,
-        "description": "Check back later"
+        "name": "Rajčatový krém",
+        "price": 65
+      },
+      {
+        "name": "Míchaný salát s s tuňákem",
+        "price": 189
+      },
+      {
+        "name": "Pinsa s rajčatovou omáčkou, mozzarellou, uzenou klobásou a uzeným sýrem provola",
+        "price": 219
+      },
+      {
+        "name": "Gnocchi s rajčatovou omáčkou a stracciatellou",
+        "price": 219
+      },
+      {
+        "name": "Tagliatelle s hovězím ragú",
+        "price": 229
+      },
+      {
+        "name": "Pečená kuřecí stehna se selským bramborem",
+        "price": 269
       }
     ],
     "sourceUrl": "https://www.saporevero.cz/",
-    "scrapedAt": "2026-12-21T06:46:45.269Z",
-    "isAvailable": false,
-    "errorMessage": "No valid menu items found"
+    "scrapedAt": "2026-12-21T09:34:21.588Z",
+    "isAvailable": true
   },
   {
     "restaurantId": "nekazanka",
