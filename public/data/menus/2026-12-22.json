@@ -156,15 +156,33 @@
     "dayOfWeek": "úterý",
     "items": [
       {
-        "name": "Menu not posted yet",
-        "price": 0,
-        "description": "Check back later"
+        "name": "Hráškový krém s mátou",
+        "price": 65
+      },
+      {
+        "name": "Míchaný salát s mozzarellou",
+        "price": 189
+      },
+      {
+        "name": "Pinsa s rajčatovou omáčkou, mozzarellou, salamem a chilli",
+        "price": 219
+      },
+      {
+        "name": "Krémové risotto s hříbky a sýrem provola",
+        "price": 229
+      },
+      {
+        "name": "Tagliatelle s rajčatovou omáčkou a uzenou klobásou",
+        "price": 229
+      },
+      {
+        "name": "Hovězí roštěnou s restovanými fazolkami a žampionovou omáčkou",
+        "price": 279
       }
     ],
     "sourceUrl": "https://www.saporevero.cz/",
-    "scrapedAt": "2026-12-22T06:46:35.019Z",
-    "isAvailable": false,
-    "errorMessage": "No valid menu items found"
+    "scrapedAt": "2026-12-22T09:03:57.485Z",
+    "isAvailable": true
   },
   {
     "restaurantId": "nekazanka",
