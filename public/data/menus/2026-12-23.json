@@ -156,15 +156,33 @@
     "dayOfWeek": "středa",
     "items": [
       {
-        "name": "Menu not posted yet",
-        "price": 0,
-        "description": "Check back later"
+        "name": "Kvetakovy krém",
+        "price": 65
+      },
+      {
+        "name": "Míchaný salát s kuřecím masem",
+        "price": 189
+      },
+      {
+        "name": "Pinsa s rajčatovou omáčkou, mozzarellou a zeleninou",
+        "price": 219
+      },
+      {
+        "name": "Gnocchi se šalvějovým máslem, sýrem grana padano a křupavou pangrattatou",
+        "price": 219
+      },
+      {
+        "name": "Spaghetti s guanciale a rajčatovou omáčkou",
+        "price": 229
+      },
+      {
+        "name": "Grilovaná kuřecí prsa s bramborami a houbovou omáčkou",
+        "price": 269
       }
     ],
     "sourceUrl": "https://www.saporevero.cz/",
-    "scrapedAt": "2026-12-23T06:46:17.823Z",
-    "isAvailable": false,
-    "errorMessage": "No valid menu items found"
+    "scrapedAt": "2026-12-23T09:08:12.961Z",
+    "isAvailable": true
   },
   {
     "restaurantId": "nekazanka",
