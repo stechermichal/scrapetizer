@@ -71,15 +71,33 @@
     "dayOfWeek": "pondělí",
     "items": [
       {
-        "name": "Menu not posted yet",
-        "price": 0,
-        "description": "Check back later"
+        "name": "Žampionový krém",
+        "price": 65
+      },
+      {
+        "name": "Míchaný salát s s tuňákem",
+        "price": 189
+      },
+      {
+        "name": "Pinsa s rajčatovou omáčkou, mozzarellou, salámem milano a sýrem provola",
+        "price": 219
+      },
+      {
+        "name": "Ravioli plněné ricottou s pestem alla genovese",
+        "price": 219
+      },
+      {
+        "name": "Tagliatelle s bílým boloňským ragú a hříbky",
+        "price": 229
+      },
+      {
+        "name": "Medailonky z vepřové panenky s bramborovým pyré a redukcí z červeného vína",
+        "price": 269
       }
     ],
     "sourceUrl": "https://www.saporevero.cz/",
-    "scrapedAt": "2026-12-28T06:48:45.287Z",
-    "isAvailable": false,
-    "errorMessage": "No valid menu items found"
+    "scrapedAt": "2026-12-28T09:02:46.223Z",
+    "isAvailable": true
   },
   {
     "restaurantId": "nekazanka",
