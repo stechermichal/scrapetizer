@@ -94,15 +94,33 @@
     "dayOfWeek": "úterý",
     "items": [
       {
-        "name": "Menu not posted yet",
-        "price": 0,
-        "description": "Check back later"
+        "name": "Dýňový krém",
+        "price": 65
+      },
+      {
+        "name": "Míchaný salát s grilovanou zeleninou a balkánským sýrem",
+        "price": 189
+      },
+      {
+        "name": "Pinsa se čtyřmi druhy sýrů",
+        "price": 219
+      },
+      {
+        "name": "Ravioli plněné ricottou s máslem a šalvějí",
+        "price": 219
+      },
+      {
+        "name": "Spaghetti s krevetami, cherry rajčátky a cuketou",
+        "price": 229
+      },
+      {
+        "name": "Pečený losos s bramborami grenaille a bylinkovou omáčkou",
+        "price": 279
       }
     ],
     "sourceUrl": "https://www.saporevero.cz/",
-    "scrapedAt": "2026-12-29T06:46:23.350Z",
-    "isAvailable": false,
-    "errorMessage": "No valid menu items found"
+    "scrapedAt": "2026-12-29T09:01:47.879Z",
+    "isAvailable": true
   },
   {
     "restaurantId": "nekazanka",
